@@ -3492,7 +3492,7 @@ window.sendAllReminders = async function() {
       const wazeLink = a.branch === 'rehovot'
         ? 'https://waze.com/ul?q=חיים+קאופמן+8+רחובות&navigate=yes'
         : 'https://waze.com/ul?q=קייזר+סנטר+מודיעין&navigate=yes';
-      const msg = `שלום ${firstName} 🌸\n\nתזכורת לתור שלך מחר:\n\n📅 ${dateStr}\n⏰ שעה: ${timeStr}\n💎 טיפול: ${a.services}\n📍 ${branchFull}\n\n🗺️ ניווט לסניף: ${wazeLink}\n\n⚠️ מדיניות ביטולים: ביטול עד 24 שעות לפני התור — חינם.\nביטול בפחות מ-24 שעות — 50% מעלות הטיפול.\n\nמצפה לראותך! ✨\n\n${MIRIT_SIGNATURE}`;
+      const msg = `שלום ${firstName} 🌸\n\nתזכורת לתור שלך מחר:\n\n📅 ${dateStr}\n⏰ שעה: ${timeStr}\n💎 טיפול: ${a.services}\n📍 ${branchFull}\n\n🗺️ ניווט לסניף: ${wazeLink}\n\n⚠️ מדיניות ביטולים: ביטול עד 24 שעות לפני התור — חינם.\nביטול בפחות מ-24 שעות — 50% מעלות הטיפול.\nאי־הגעה לתור ללא הודעה מוקדמת — חיוב מלא בגובה עלות הטיפול.\n\nמצפה לראותך! ✨\n\n${MIRIT_SIGNATURE}`;
 
       const res = await fetch('https://wappi.pro/api/sync/message/send?profile_id=e4a694b6-eea0', {
         method: 'POST',
